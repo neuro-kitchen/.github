@@ -14,8 +14,8 @@ and work with the agents you already use. Everything is free and open source: MI
 
 | Project | What it does | Install |
 |---|---|---|
-| [**dsp-kitchen**](https://github.com/neuro-kitchen/dsp-kitchen) | Signal processing and spike sorting on any GPU or the CPU: desktop app, Python, Rust, command line and lab server. [Docs](https://neuro-kitchen.github.io/dsp-kitchen/) · [Try it](https://neuro-kitchen.github.io/dsp-kitchen/viewer/) | `pip install dspk` |
-| [**lucem**](https://github.com/neuro-kitchen/lucem) | Histology and microscopy on any GPU or the CPU: look at slides and volumes, find and classify cells, measure. [Docs](https://neuro-kitchen.github.io/lucem/) · [Try it](https://neuro-kitchen.github.io/lucem/viewer/) | `pip install lucem` |
+| [**dsp-kitchen**](https://github.com/neuro-kitchen/dsp-kitchen) ![dsp-kitchen’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/dsp-kitchen?label=) | Signal processing and spike sorting on any GPU or the CPU: desktop app, Python, Rust, command line and lab server. [Docs](https://neuro-kitchen.github.io/dsp-kitchen/) · [Try it](https://neuro-kitchen.github.io/dsp-kitchen/viewer/) | `pip install dspk` |
+| [**lucem**](https://github.com/neuro-kitchen/lucem) ![lucem’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/lucem?label=) | Histology and microscopy on any GPU or the CPU: look at slides and volumes, find and classify cells, measure. [Docs](https://neuro-kitchen.github.io/lucem/) · [Try it](https://neuro-kitchen.github.io/lucem/viewer/) | `pip install lucem` |
 
 **In development: no release yet**
 
@@ -29,11 +29,11 @@ and work with the agents you already use. Everything is free and open source: MI
 
 | Project | What it does | Install |
 |---|---|---|
-| [**kitchen**](https://github.com/neuro-kitchen/kitchen) | One look, one frame and one list of actions for every app | `cargo add kitchen-ui` |
-| [**kitchen-compute**](https://github.com/neuro-kitchen/kitchen-compute) | Chooses the GPU or the CPU while a program runs, and manages its memory | `cargo add kitchen-compute` |
-| [**kitchen-math**](https://github.com/neuro-kitchen/kitchen-math) | Shared math on the GPU: statistics, linear algebra, clustering, FFT | `cargo add kitchen-math` |
-| [**neuro-io**](https://github.com/neuro-kitchen/neuro-io) | Reads and writes electrophysiology recordings, including NWB and Zarr | `cargo add neuro-io` |
-| [**kitchen-template**](https://github.com/neuro-kitchen/kitchen-template) | The starting point for a new app | |
+| [**kitchen**](https://github.com/neuro-kitchen/kitchen) ![kitchen’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/kitchen?label=) | One look, one frame and one list of actions for every app | `cargo add kitchen-ui` |
+| [**kitchen-compute**](https://github.com/neuro-kitchen/kitchen-compute) ![kitchen-compute’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/kitchen-compute?label=) | Chooses the GPU or the CPU while a program runs, and manages its memory | `cargo add kitchen-compute` |
+| [**kitchen-math**](https://github.com/neuro-kitchen/kitchen-math) ![kitchen-math’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/kitchen-math?label=) | Shared math on the GPU: statistics, linear algebra, clustering, FFT | `cargo add kitchen-math` |
+| [**neuro-io**](https://github.com/neuro-kitchen/neuro-io) ![neuro-io’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/neuro-io?label=) | Reads and writes electrophysiology recordings, including NWB and Zarr | `cargo add neuro-io` |
+| [**kitchen-template**](https://github.com/neuro-kitchen/kitchen-template) ![kitchen-template’s latest release](https://img.shields.io/github/v/release/neuro-kitchen/kitchen-template?label=) | The starting point for a new app | |
 
 <!-- Keep this list in sync with src/data/tools.ts in neuro-kitchen.github.io. -->
 
