@@ -63,4 +63,5 @@ If these tools help your research:
 
 Bug reports, feature ideas, and pull requests are welcome. See the
 [contributing guide](https://github.com/neuro-kitchen/.github/blob/main/CONTRIBUTING.md) to get started,
-or join the [discussions](https://github.com/orgs/neuro-kitchen/discussions).
+join the [discussions](https://github.com/orgs/neuro-kitchen/discussions), or chat on
+[Discord](https://discord.gg/CsQSG9Mab).
