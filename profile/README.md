@@ -22,7 +22,7 @@ and work with the agents you already use. Everything is free and open source: MI
 | Project | What it does |
 |---|---|
 | [**garnish**](https://github.com/neuro-kitchen/garnish) *(coming soon)* | Statistics checked against SciPy and statsmodels, and figures you can reopen and change |
-| [**neuro-convert**](https://github.com/neuro-kitchen/neuro-convert) | Convert recordings (TDT, SpikeGLX, Intan, Open Ephys, Blackrock, Neuralynx) to NWB, and check the copy against the source |
+| [**neuro-convert**](https://github.com/neuro-kitchen/neuro-convert) *(coming soon)* | Convert recordings (TDT, SpikeGLX, Intan, Open Ephys, Blackrock, Neuralynx) to NWB, and check the copy against the source |
 | [**kitchen-orchestrate**](https://github.com/neuro-kitchen/kitchen-orchestrate) *(coming soon)* | Keep a lab's projects and data in order, and run chains of the tools over them |
 
 **What the apps are built on**
