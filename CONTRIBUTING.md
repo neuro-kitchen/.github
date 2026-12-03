@@ -12,7 +12,7 @@ Thanks for wanting to help! Contributions from researchers and developers are bo
 ## Making a change
 
 1. **Fork** the repository and create a branch from the **version branch** the next release is
-   built on (`version/v0.0.x`, `versions/v0.0.x` in dsp-kitchen; the newest one), or from `main`
+   built on (`versions/v*`; the newest one), or from `main`
    if the project has none.
 2. **Make your change**, keeping each pull request focused on one thing, and each commit on one
    concern.
@@ -39,8 +39,8 @@ approves) and makes the GitHub release from the changelog.
 
 ## License
 
-By contributing, you agree that your contributions are licensed under the
-[Apache License 2.0](LICENSE), the same license as the project.
+By contributing, you agree that your contributions are licensed under the license of the project you
+contribute to: **MIT OR Apache-2.0** for the tools (see each repository's `LICENSE` files).
 
 ## Code of conduct
 
