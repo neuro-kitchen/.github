@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Ask a question on Discord
-    url: https://discord.gg/CsQSG9Mab
+    url: https://discord.gg/BSNxQrhVJ8
     about: For questions and chat. Please report bugs here, so they are not lost.
   - name: Report a security vulnerability
     url: https://github.com/neuro-kitchen/.github/blob/main/SECURITY.md
